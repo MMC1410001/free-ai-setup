@@ -7,3 +7,6 @@ state/
 Thumbs.db
 .claude/settings.local.json*
 scripts/chat-launch.vbs
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
